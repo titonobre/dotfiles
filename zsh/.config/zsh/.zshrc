@@ -50,10 +50,17 @@ zinit snippet OMZP::command-not-found
 autoload -Uz compinit && compinit -d "$XDG_CACHE_HOME"/zsh/zcompdump-$ZSH_VERSION
 zinit cdreplay -q
 
-# Load Plugins after Completions
-zinit light Aloxaf/fzf-tab
-zinit light zsh-users/zsh-syntax-highlighting
+# Load Plugins after Completions (lazy-loaded for performance)
+zinit ice wait"0" atload'_zsh_autosuggest_start' lucid
 zinit light zsh-users/zsh-autosuggestions
+
+zinit ice wait"1" lucid
+zinit light zsh-users/zsh-syntax-highlighting
+
+zinit ice wait"2" lucid
+zinit light Aloxaf/fzf-tab
+
+zinit ice wait"2" lucid
 zinit light atuinsh/atuin
 
 # Completion Styling
