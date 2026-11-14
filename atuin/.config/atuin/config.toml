@@ -32,6 +32,10 @@ enter_accept = true
 ## Defaults to false. If enabled, when triggered after &&, || or |, Atuin will complete commands to chain rather than replace the current line.
 command_chaining = true
 
+[daemon]
+enabled = true
+autostart = true
+
 [sync]
 # Enable sync v2 by default
 # This ensures that sync v2 is enabled for new installs only
