@@ -24,8 +24,6 @@ brew "git"
 brew "git-absorb"
 # Syntax-highlighting pager for git and diff output
 brew "git-delta"
-# Interpreted, interactive, object-oriented programming language
-brew "python@3.13"
 # Quickly rewrite git repository history
 brew "git-filter-repo"
 # Audit git repos for secrets
@@ -46,6 +44,8 @@ brew "mise"
 brew "mkcert"
 # NCurses Disk Usage
 brew "ncdu"
+# Interpreted, interactive, object-oriented programming language
+brew "python@3.13", link: false
 # Search tool like grep and The Silver Searcher
 brew "ripgrep"
 # Organize software neatly under a single directory tree (e.g. /usr/local)
