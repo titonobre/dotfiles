@@ -45,7 +45,7 @@ brew "mkcert"
 # NCurses Disk Usage
 brew "ncdu"
 # Interpreted, interactive, object-oriented programming language
-brew "python@3.13", link: false
+brew "python@3.14", link: false
 # Search tool like grep and The Silver Searcher
 brew "ripgrep"
 # Organize software neatly under a single directory tree (e.g. /usr/local)
