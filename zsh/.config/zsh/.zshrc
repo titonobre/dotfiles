@@ -43,7 +43,6 @@ zinit light zsh-users/zsh-completions
 
 # Add Snippets
 zinit snippet OMZP::git
-zinit snippet OMZP::npm
 zinit snippet OMZP::sudo
 zinit snippet OMZP::command-not-found
 
