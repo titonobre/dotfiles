@@ -66,6 +66,4 @@ brew "yazi"
 brew "zoxide"
 # Prompt theme engine for any shell
 brew "jandedobbeleer/oh-my-posh/oh-my-posh"
-# A simple terminal UI for git commands, written in Go
-brew "jesseduffield/lazynpm/lazynpm"
 cask "font-meslo-lg-nerd-font"
