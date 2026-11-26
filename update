@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+
+set -e
+
+# Homebrew
+brew update
+brew upgrade
+
+# Zinit and Plugins
+zinit self-update
+zinit update --parallel
