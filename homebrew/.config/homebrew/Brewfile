@@ -1,6 +1,5 @@
 tap "buo/cask-upgrade"
 tap "homebrew/bundle"
-tap "jandedobbeleer/oh-my-posh"
 tap "jesseduffield/lazynpm"
 # Display directories as trees (with optional color/HTML output)
 brew "tree"
@@ -44,6 +43,8 @@ brew "mise"
 brew "mkcert"
 # NCurses Disk Usage
 brew "ncdu"
+# Theme for zsh
+brew "powerlevel10k"
 # Interpreted, interactive, object-oriented programming language
 brew "python@3.14", link: false
 # Search tool like grep and The Silver Searcher
@@ -64,6 +65,4 @@ brew "xplr"
 brew "yazi"
 # Shell extension to navigate your filesystem faster
 brew "zoxide"
-# Prompt theme engine for any shell
-brew "jandedobbeleer/oh-my-posh/oh-my-posh"
 cask "font-meslo-lg-nerd-font"
