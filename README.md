@@ -58,5 +58,5 @@ brew bundle install
 Update Bundle
 
 ```sh
-brew bundle dump --force --no-vscode --no-npm
+brew bundle dump --force --no-vscode --no-npm --no-uv
 ```
